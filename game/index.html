@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#17222b">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23df4b26'/%3E%3Crect x='16' y='17' width='13' height='30' rx='3' fill='%23fff7e8' transform='skewY(-8)'/%3E%3Crect x='35' y='17' width='13' height='30' rx='3' fill='%231c2a35' transform='skewY(-8)'/%3E%3C/svg%3E">
+  <title>BotArena — sealed-bid dispatch league</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to the arena</a>
+  <header class="topbar" id="topbar">
+    <button class="brand" type="button" data-nav="arena" aria-label="BotArena home">
+      <span class="brand-glyph" aria-hidden="true"><i></i><i></i></span>
+      <span class="brand-copy"><strong>BOTARENA</strong><small>SEALED-BID DISPATCH</small></span>
+    </button>
+    <nav class="main-nav" aria-label="Primary screens">
+      <button type="button" data-nav="arena">Arena</button>
+      <button type="button" data-nav="replay">Replay</button>
+      <button type="button" data-nav="leaderboard">Leaderboard</button>
+      <button type="button" data-nav="compare">Version compare</button>
+      <button type="button" data-nav="developer">Developer</button>
+    </nav>
+    <div class="topbar-facts" aria-label="App facts">
+      <span class="signal-dot" aria-hidden="true"></span>
+      <span>5 FAMILIES</span><span class="fact-rule"></span><span>60 SEALED ORDERS</span>
+    </div>
+  </header>
+  <main id="main" class="shell" tabindex="-1"></main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript><p class="noscript">BotArena needs JavaScript to run its deterministic engine. Open this file from a local static server with JavaScript enabled.</p></noscript>
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
